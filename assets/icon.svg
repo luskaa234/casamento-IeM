@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">Monograma I e M</title>
+  <rect width="512" height="512" rx="112" fill="#f8f5ec"/>
+  <circle cx="256" cy="256" r="188" fill="#f3eddf" stroke="#c9a35d" stroke-width="10"/>
+  <circle cx="256" cy="256" r="164" fill="none" stroke="#c9a35d" stroke-width="3" opacity=".65"/>
+  <text x="206" y="292" text-anchor="middle" fill="#637044" font-family="Cormorant Garamond, Georgia, serif" font-size="116" font-style="italic" font-weight="700">I</text>
+  <text x="256" y="286" text-anchor="middle" fill="#637044" font-family="Cormorant Garamond, Georgia, serif" font-size="66" font-style="italic" font-weight="600">e</text>
+  <text x="318" y="292" text-anchor="middle" fill="#637044" font-family="Cormorant Garamond, Georgia, serif" font-size="116" font-style="italic" font-weight="700">M</text>
+  <path d="M170 340c38 14 134 14 172 0" fill="none" stroke="#c9a35d" stroke-width="6" stroke-linecap="round"/>
+</svg>

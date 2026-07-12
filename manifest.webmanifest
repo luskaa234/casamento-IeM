@@ -1,0 +1,17 @@
+{
+  "name": "Convite Ihanny & Ryan",
+  "short_name": "Ihanny & Ryan",
+  "description": "Convite especial para os padrinhos de Ihanny e Ryan.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f8f5ec",
+  "theme_color": "#59663b",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
